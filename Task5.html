@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<title>Tejaswini Fashion Store</title>
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<link rel="stylesheet" href="Task5.css">
+
+</head>
+
+
+<body>
+
+
+<header>
+
+<h1>🛍️ Tejaswini Fashion Store</h1>
+
+
+<nav>
+
+<button onclick="showSection('home')">Home</button>
+<button onclick="showSection('cart')">Cart 🛒</button>
+<button onclick="showSection('wishlist')">Wishlist ❤️</button>
+<button onclick="showSection('orders')">Orders 📦</button>
+
+</nav>
+
+</header>
+
+<section id="home">
+
+
+<input type="text" 
+id="search"
+placeholder="Search Products..."
+onkeyup="filterProducts()">
+
+
+
+<select id="category" onchange="filterProducts()">
+
+<option value="all">All Categories</option>
+<option value="fashion">Fashion</option>
+<option value="electronics">Electronics</option>
+<option value="accessories">Accessories</option>
+
+</select>
+
+<select id="price" onchange="filterProducts()">
+
+<option value="all">All Prices</option>
+<option value="1000">Below ₹1000</option>
+<option value="5000">Below ₹5000</option>
+<option value="10000">Below ₹10000</option>
+
+</select>
+
+<div class="products" id="productContainer"></div>
+
+
+</section>
+
+<section id="cart" class="hide">
+
+
+<h2>Checkout Details 🛒</h2>
+
+
+<input type="text" id="name" placeholder="Enter Name">
+
+
+<input type="email" id="email" placeholder="Enter Email ID">
+
+
+<textarea id="address" placeholder="Enter Address"></textarea>
+
+
+
+<div id="cartItems"></div>
+
+
+<h3 id="total"></h3>
+
+
+<button onclick="placeOrder()">
+Place Order
+</button>
+
+
+</section>
+
+<section id="wishlist" class="hide">
+
+<h2>Your Wishlist ❤️</h2>
+
+<div id="wishItems"></div>
+
+</section>
+
+<section id="orders" class="hide">
+
+<h2>Your Orders 📦</h2>
+
+<div id="orderItems"></div>
+
+</section>
+
+<script src="Task5.js"></script>
+
+
+</body>
+</html>
